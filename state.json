@@ -1,8 +1,5 @@
 {
 "seen": [
-"117536920218712868",
-"117536920928719302",
-"117536921603277618",
 "117536923739685502",
 "117536924395377337",
 "117536924988499960",
@@ -799,12 +796,12 @@
 "117750595489259961",
 "117752168005112506",
 "117752168457844108",
-"117752493091325753"
+"117752493091325753",
+"117753510317091760",
+"117753592484305980",
+"117753598890885362"
 ],
 "keys": [
-"202610311824|Congressman Dave Joyce is doing an incre",
-"202610311824|Congressman Mike Carey is a Fantastic Ad",
-"202610311824|Congressman Troy Balderson is a terrific",
 "202610311825|Congressman Max Miller is a fantastic Ch",
 "202610311825|Congressman Mike Turner is doing a truly",
 "202610311825|It is my Great Honor to endorse America ",
@@ -1601,8 +1598,11 @@
 "202612081204|The Ballroom that is being built at the ",
 "202612081844|View image",
 "202612081845|View image",
-"202612082007|I am pleased to inform the loved ones of"
+"202612082007|I am pleased to inform the loved ones of",
+"202612090026|To Members of the Federal Reserve Board:",
+"202612090047|Matt Brasseaux, my White House Political",
+"202612090048|Steven Cheung, a man who has contributed"
 ],
-"last_run_et": "2026-12-08 17:13",
+"last_run_et": "2026-12-08 23:43",
 "source": "trumpstruth.org"
 }
